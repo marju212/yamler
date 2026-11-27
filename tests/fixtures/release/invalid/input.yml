@@ -1,0 +1,9 @@
+include:
+  - local: ci/common.yml
+  - local: ci/package.yml
+    inputs:
+      flavor: release
+      workers: "2"
+  - local: ci/jobs/*.yml
+
+stages: [build, test, deploy]

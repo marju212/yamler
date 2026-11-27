@@ -1,0 +1,9 @@
+workflow:
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "push"'
+
+test:
+  image: python:3.9.25-bookworm
+  script:
+    - bin/yamler --strict
+    - python -S -m unittest discover -v

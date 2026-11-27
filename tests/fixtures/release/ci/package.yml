@@ -1,0 +1,15 @@
+spec:
+  inputs:
+    flavor:
+      options: [release, debug]
+    workers:
+      type: number
+      default: 1
+---
+"package-$[[ inputs.flavor ]]":
+  extends: .runner
+  stage: build
+  parallel: $[[ inputs.workers ]]
+  artifacts:
+    paths: [dist/]
+  script: make package

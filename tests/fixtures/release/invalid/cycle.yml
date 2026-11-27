@@ -1,0 +1,9 @@
+include:
+  - pipeline.yml
+  - local: invalid/cycle.yml
+    rules:
+      - when: always
+
+verify:
+  stage: test
+  script: make verify

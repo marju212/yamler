@@ -1,0 +1,6 @@
+.commands:
+  setup:
+    - mkdir -p .cache
+    - |
+      echo "Preparing build"
+      echo "Environment ready"

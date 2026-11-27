@@ -1,0 +1,6 @@
+GitLab CI/CD pipeline editor schema
+Source: https://gitlab.com/gitlab-org/gitlab/-/raw/v19.5.1-ee/app/assets/javascripts/editor/schema/ci.json
+Tag: v19.5.1-ee
+Commit: 48423440144bd0277164a2033a729385a9cc9842
+SHA-256: 98e54051f78236ae22281857ff38c7fc634b88b5008d1326a8d1a5b0b22d8da5
+License: MIT Expat (see LICENSE.gitlab, copied from this tag)

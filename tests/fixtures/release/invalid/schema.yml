@@ -1,0 +1,9 @@
+include: pipeline.yml
+
+verify:
+  artifacts:
+    paths: [reports/]
+    expire_at: 1 week
+  paths: [coverage/]
+  retry:
+    max: 3

@@ -1,0 +1,9 @@
+include: pipeline.yml
+
+.review:
+  extends: .preview
+.preview:
+  extends: .review
+preview:
+  extends: .preview
+  script: !reference [.commands, missing-command]

@@ -1,0 +1,15 @@
+include: ci/commands.yml
+default:
+  image: python:3.9
+.runner:
+  before_script: !reference [.commands, setup]
+  variables: &settings
+    MODE: release
+  cache:
+    key: release
+    paths: [.cache/]
+.test-runner:
+  extends: .runner
+  variables:
+    <<: *settings
+    SUITE: integration

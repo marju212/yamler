@@ -1,0 +1,11 @@
+include: pipeline.yml
+
+.review:
+  variables: &review_vars
+    REVIEW: enabled
+    REVIEW: disabled
+preview:
+  extends: .runner
+  variables:
+    <<: *review_vars
+  script: ./review.sh
